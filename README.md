@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=180&section=header&text=Jerry Chen&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=c4b5fd" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=180&section=header&text=Jerry&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=c4b5fd" width="100%" />
 
 </div>
 
@@ -8,11 +8,9 @@
 
 ### About Me
 
-🌏 &nbsp;Based in **YOUR_CITY, YOUR_COUNTRY**<br>
+🌏 &nbsp;Based in **Brisbane, Australia**<br>
 💼 &nbsp;Full Stack Developer — building scalable web apps from frontend to infra<br>
-🔭 &nbsp;Currently working on **YOUR_CURRENT_PROJECT**<br>
-📚 &nbsp;Learning **YOUR_CURRENT_LEARNING_TOPIC**<br>
-✉️ &nbsp;Reach me at **your@email.com**
+✉️ &nbsp;Reach me at **q00951328@gmail.com**
 
 ---
 
