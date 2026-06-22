@@ -1,18 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=180&section=header&text=YOUR_NAME&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=c4b5fd" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-```
-> initializing profile...
-> loading stack...
-> status: building cool things
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:06b6d4&height=180&section=header&text=Jerry Chen&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=18&descColor=c4b5fd" width="100%" />
 
 </div>
 
@@ -20,16 +8,11 @@
 
 ### About Me
 
-```typescript
-const YOUR_NAME = {
-  location:   "YOUR_CITY, YOUR_COUNTRY",
-  role:       "Full Stack Developer",
-  focus:      ["scalable web apps", "clean APIs", "great UX"],
-  currently:  "working on YOUR_CURRENT_PROJECT",
-  learning:   "YOUR_CURRENT_LEARNING_TOPIC",
-  contact:    "your@email.com",
-};
-```
+🌏 &nbsp;Based in **YOUR_CITY, YOUR_COUNTRY**<br>
+💼 &nbsp;Full Stack Developer — building scalable web apps from frontend to infra<br>
+🔭 &nbsp;Currently working on **YOUR_CURRENT_PROJECT**<br>
+📚 &nbsp;Learning **YOUR_CURRENT_LEARNING_TOPIC**<br>
+✉️ &nbsp;Reach me at **your@email.com**
 
 ---
 
@@ -57,77 +40,6 @@ const YOUR_NAME = {
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
----
-
-### Featured Projects
-
-<div align="center">
-<table>
-<tr>
-<td width="50%">
-
-**[Project Alpha](https://github.com/YOUR_USERNAME/project-alpha)**
-
-A brief one-liner about what this project does and why it matters.
-
-`TypeScript` `Next.js` `PostgreSQL`
-
-⭐ Stars · 🍴 Forks
-
-</td>
-<td width="50%">
-
-**[Project Beta](https://github.com/YOUR_USERNAME/project-beta)**
-
-A brief one-liner about what this project does and why it matters.
-
-`Python` `FastAPI` `Redis`
-
-⭐ Stars · 🍴 Forks
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**[Project Gamma](https://github.com/YOUR_USERNAME/project-gamma)**
-
-A brief one-liner about what this project does and why it matters.
-
-`React` `Node.js` `Docker`
-
-⭐ Stars · 🍴 Forks
-
-</td>
-<td width="50%">
-
-**[Project Delta](https://github.com/YOUR_USERNAME/project-delta)**
-
-A brief one-liner about what this project does and why it matters.
-
-`AWS` `Go` `Terraform`
-
-⭐ Stars · 🍴 Forks
-
-</td>
-</tr>
-</table>
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=06b6d4&text_color=94a3b8&rank_icon=github" />
-&nbsp;&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=94a3b8&langs_count=6" />
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=06b6d4&currStreakLabel=8b5cf6" />
 
 </div>
 
